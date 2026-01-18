@@ -1,0 +1,22 @@
+#box1 {
+            display: none; 
+            margin-top: 20px;
+            font-size: 20px;
+            color: rgb(28, 20, 20);
+        }
+body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a3c6f;
+        }
+button{
+    color: rgb(35, 36, 14);
+    font-size:12px;
+    height: 50px;
+    width: 250px;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <title>Текстти убактылуу көрсөтүү</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button  onclick="showText()">Бас </button>
+
+    
+    <div id="box1">Hello.</div>
+
+    <script>
+        function showText() {
+            var textElement = document.getElementById("box1");
+            
+            
+            textElement.style.display = "block";
+
+            
+            setTimeout(function() {
+                textElement.style.display = "none";
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
